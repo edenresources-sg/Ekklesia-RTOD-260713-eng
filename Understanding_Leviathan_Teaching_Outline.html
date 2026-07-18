@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Understanding Leviathan | Teaching Outline</title>
+<style>
+  :root{
+    --navy:#1F3864;
+    --navy-dark:#132845;
+    --gold:#BF8F00;
+    --gold-light:#FFF2CC;
+    --red:#C00000;
+    --text:#28313d;
+    --muted:#5a6472;
+    --card:#F4F6F8;
+    --border:#E3E7EA;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    font-family:Calibri,'Segoe UI',Candara,Optima,Helvetica,Arial,sans-serif;
+    color:var(--text);
+    background:#fff;
+    line-height:1.75;
+    font-size:16px;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:0 28px 80px;}
+  .cover{
+    background:linear-gradient(155deg,var(--navy-dark),var(--navy));
+    color:#fff;
+    padding:70px 28px 56px;
+    text-align:center;
+    margin-bottom:48px;
+  }
+  .cover .kicker{
+    letter-spacing:3px;
+    font-size:13px;
+    font-weight:600;
+    color:var(--gold);
+    text-transform:uppercase;
+    margin-bottom:18px;
+  }
+  .cover h1{
+    font-family:Cambria,Georgia,'Times New Roman',serif;
+    font-weight:700;
+    font-size:42px;
+    margin:0 0 14px;
+    letter-spacing:.5px;
+  }
+  .cover .series{
+    font-style:italic;
+    font-size:15px;
+    color:#CADCE8;
+    max-width:620px;
+    margin:0 auto 18px;
+  }
+  .cover .speaker{
+    font-weight:700;
+    color:var(--gold);
+    font-size:16px;
+    margin-bottom:22px;
+  }
+  .cover .meta{
+    font-size:12.5px;
+    color:#9FB3C4;
+    border-top:1px solid rgba(255,255,255,0.15);
+    padding-top:16px;
+    display:inline-block;
+  }
+  h1.sec{
+    font-family:Cambria,Georgia,'Times New Roman',serif;
+    color:var(--navy);
+    font-size:25px;
+    font-weight:700;
+    border-bottom:2px solid var(--card);
+    padding-bottom:10px;
+    margin:52px 0 20px;
+  }
+  h2.sub{
+    font-family:Cambria,Georgia,'Times New Roman',serif;
+    color:var(--navy);
+    font-size:20px;
+    font-weight:700;
+    margin:34px 0 14px;
+  }
+  h3.point{
+    font-family:Cambria,Georgia,'Times New Roman',serif;
+    color:var(--gold);
+    font-size:17px;
+    font-weight:700;
+    margin:26px 0 10px;
+  }
+  p{margin:0 0 14px;}
+  .verse{
+    font-family:Cambria,Georgia,'Times New Roman',serif;
+    font-style:italic;
+    color:var(--red);
+    border-left:3px solid var(--red);
+    padding:4px 0 4px 18px;
+    margin:14px 0 18px;
+    font-size:15px;
+  }
+  ul.bullets{margin:0 0 16px;padding-left:0;list-style:none;}
+  ul.bullets li{
+    position:relative;
+    padding-left:22px;
+    margin-bottom:9px;
+  }
+  ul.bullets li::before{
+    content:"";
+    position:absolute;
+    left:4px;
+    top:10px;
+    width:6px;height:6px;
+    border-radius:50%;
+    background:var(--gold);
+  }
+  ol.numbered{margin:0 0 16px;padding-left:26px;}
+  ol.numbered li{margin-bottom:10px;padding-left:4px;}
+  .prayer-box{
+    background:var(--navy-dark);
+    color:#fff;
+    border-radius:10px;
+    padding:26px 30px;
+    margin:18px 0 8px;
+  }
+  .prayer-box p{
+    font-family:Cambria,Georgia,'Times New Roman',serif;
+    font-style:italic;
+    color:#E4ECF2;
+    margin:0;
+  }
+  .callout{
+    background:var(--card);
+    border-radius:10px;
+    padding:18px 22px;
+    margin:16px 0;
+    font-size:14.5px;
+    color:var(--muted);
+  }
+  table.compare{
+    width:100%;
+    border-collapse:collapse;
+    margin:18px 0 26px;
+    font-size:14px;
+  }
+  table.compare th, table.compare td{
+    border:1px solid var(--border);
+    padding:12px 14px;
+    text-align:left;
+    vertical-align:top;
+  }
+  table.compare th{
+    background:var(--navy);
+    color:#fff;
+    font-weight:700;
+  }
+  table.compare th:last-child{background:var(--red);}
+  table.compare td:first-child{font-weight:700;color:var(--navy);background:#EAF0F6;}
+  table.compare td:last-child{background:var(--gold-light);}
+  .footer-note{
+    text-align:center;
+    color:#9aa4ad;
+    font-size:12.5px;
+    margin-top:60px;
+  }
+  @media (max-width:600px){
+    .cover h1{font-size:30px;}
+    h1.sec{font-size:20px;}
+  }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="kicker">RTOD Teaching Series · Session One</div>
+  <h1>Understanding Leviathan</h1>
+  <div class="series">Series: Discerning Leviathan and the Python (Serpent) — Overcoming in Truth and Humility, in the Spirit</div>
+  <div class="speaker">Speaker: Pastor Daniel Tan (陳添榮牧師)</div>
+  <div class="meta">Original message dated 13.07.2026 | Compiled from 【RTOD Pure Message】 Understanding Leviathan</div>
+</div>
+
+<div class="wrap">
+
+  <h1 class="sec">Opening Prayer</h1>
+  <div class="prayer-box">
+    <p>Dear Heavenly Father, we come before You, especially in this season, asking You to give us strategies for warfare and grace for discernment. Help us to be rooted in Your truth as we learn to discern spirits and dark powers, so that we may recognize, break through, and be freed from every attack of the enemy. In Jesus' name, Lord, teach us Yourself. Amen.</p>
+  </div>
+
+  <h1 class="sec">I. Introduction and Purpose of This Session</h1>
+  <p>This series has rarely been taught systematically in the church setting, because it touches on spiritual warfare and prophetic revelation. Today we focus on one of two dark powers often discussed online but rarely properly addressed in the church: Leviathan.</p>
+  <h3 class="point">Core Purpose of This Session</h3>
+  <ul class="bullets">
+    <li><strong>Discerning a pattern, not hunting witches</strong> — This session is not meant to train disciples to go around looking for &ldquo;does this person have an evil spirit,&rdquo; but to help us discern a spiritual pattern that recurs throughout Scripture.</li>
+    <li><strong>Across the personal, the family, and the church</strong> — This pattern shows up in personal life, in families, in the church — and also in the political realm, with an influence far beyond what we imagine.</li>
+    <li><strong>Confusion is not merely interpersonal</strong> — When words are twisted, relationships are torn, pride is magnified, and confusion replaces peace, this may well be a spiritual-level attack rather than simply a personality clash.</li>
+    <li><strong>Positions have powers behind them</strong> — Political positions are only the outcome of a spiritual battle; every position has powers of influence behind it, and we need to be especially watchful in discerning this.</li>
+  </ul>
+
+  <h1 class="sec">II. What Is Leviathan? — Biblical Basis</h1>
+  <p>The Chinese Union Version does not transliterate the name &ldquo;Leviathan,&rdquo; so many verses that mention Leviathan go unnoticed by Chinese readers. The English Bible, however, lists the word clearly.</p>
+
+  <h3 class="point">1. Job Chapter 41</h3>
+  <p>The whole chapter describes a creature of unmatched ferocity that no one can subdue: its scales &ldquo;shut up together as with a close seal&hellip; they are joined one to another, they stick together, that they cannot be sundered&rdquo; (Job 41:15-17); it &ldquo;beholdeth all high things: he is a king over all the children of pride&rdquo; (Job 41:33-34).</p>
+  <p>These descriptions go beyond an ordinary crocodile — breathing fire, smoking nostrils, moving through the sea — suggesting Leviathan is not simply an ordinary creature but &ldquo;a king over all the children of pride,&rdquo; a being for which we need to form a distinctly spiritual understanding.</p>
+
+  <h3 class="point">2. Isaiah 27:1</h3>
+  <div class="verse">&ldquo;In that day the LORD with his sore and great and strong sword shall punish leviathan the piercing serpent, even leviathan that crooked serpent; and he shall slay the dragon that is in the sea.&rdquo;</div>
+  <p>The Chinese translation omits both &ldquo;Leviathan&rdquo; and &ldquo;dragon&rdquo; — the original text describes it as a &ldquo;Twisting Serpent,&rdquo; a force that twists truth, twists communication, and twists relationships.</p>
+
+  <h3 class="point">3. Common Spiritual Definitions</h3>
+  <ul class="bullets">
+    <li>Twisting Serpent</li>
+    <li>Water Spirit / Marine Spirit</li>
+    <li>A spiritual principality — and a high-ranking one</li>
+    <li>A spirit that breaks covenants</li>
+    <li>A spirit closely tied to pride</li>
+    <li>A spirit that produces confusion, misunderstanding, slander, and division</li>
+  </ul>
+  <p>Testimony reference: There is a testimony that when a certain Satanic cult leader in America was struck down by the Lord, a demon appeared to a pastor and, when asked who it was, answered: &ldquo;I am Leviathan&rdquo; — confirming that this is a real, high-ranking spiritual power.</p>
+
+  <h3 class="point">4. Leviathan and Pride</h3>
+  <div class="verse">&ldquo;He is a king over all the children of pride.&rdquo; (Job 41:34)</div>
+  <p>Leviathan is called &ldquo;the king of all the children of pride&rdquo; — this is the key to understanding it: its essence is pride. When discerning a spiritual attack, we must ask: what is the nature and character of this attack? Uncleanness? Greed? Pride? Fear? Every dark power's character corresponds to its name, and Leviathan's core is pride.</p>
+
+  <h1 class="sec">III. The Main Symptoms of Leviathan</h1>
+
+  <h2 class="sub">Symptom One: Distorts Communication</h2>
+  <p>This is Leviathan's most visible manifestation: you say A, and the other person hears B; you express care, yet they feel mocked or accused. Well-meaning communication, passed through Leviathan's &ldquo;filter,&rdquo; is twisted into hostile accusation — becoming the factor that tears relationships apart.</p>
+  <p>Its core strategy: twisting communication, distorting words, manufacturing misunderstanding. Once words are misunderstood, explaining only brings more confusion, because the other person's reception of the information has already been distorted, and rational communication fails as a result.</p>
+
+  <h2 class="sub">Symptom Two: Pride Is Stirred Up</h2>
+  <p>Under this power's influence, a person becomes unwilling to be corrected or to apologize, always believing they are right, with extremely strong defensiveness; in conversation, they are not listening to your explanation but guessing whether you are trying to attack them. They often see themselves as the victim, and frequently use spiritual language to justify and self-righteously defend themselves.</p>
+  <h3 class="point">The Anatomy of Pride (Job 41:15-17)</h3>
+  <div class="verse">&ldquo;His scales are his pride, shut up together as with a close seal. One is so near to another, that no air can come between them. They are joined one to another, they stick together, that they cannot be sundered.&rdquo;</div>
+  <ul class="bullets">
+    <li><strong>Shut up together</strong> — Refusing correction; an extremely strong self-defense mechanism</li>
+    <li><strong>Joined one to another</strong> — Lies and pride's logic reinforce each other, forming a fortified stronghold</li>
+    <li><strong>No air can come between them</strong> — &ldquo;Air/breath&rdquo; represents the Holy Spirit and the revelation of truth; the scales of pride completely block the Spirit's work</li>
+  </ul>
+  <p>Reminder: The environment Leviathan loves is not just quarreling, but pride &ldquo;wrapped in a spiritual coat&rdquo; — this person may not be unspiritual, but rather too confident in their own spiritual feelings. Truth is truth, regardless of whether you are &ldquo;spiritual&rdquo;; it does not become right simply because you feel spiritual.</p>
+
+  <h2 class="sub">Symptom Three: Breaks Covenant Relationships</h2>
+  <p>Leviathan specifically attacks the following covenant relationships:</p>
+  <ul class="bullets">
+    <li>Marriage</li>
+    <li>Family</li>
+    <li>Pastoral relationships (pastor and leaders, leaders and flock)</li>
+    <li>Ministry teams</li>
+    <li>Prophetic teams (prophets are not always right — a prophet is human and needs to be tested by others)</li>
+    <li>Intercessory teams</li>
+    <li>Relationships among church leaders</li>
+  </ul>
+  <p>It delights in causing division, continually stirring up conflict among friends, spouses, co-workers, and ministry partners, until the trust and covenant relationships between them are completely broken. Like the spirit of Jezebel, it also loves drawing near to those with authority and position, influencing and undermining from within, in order to usurp their place.</p>
+
+  <h2 class="sub">Symptom Four: Produces a Spiritual Fog</h2>
+  <p>It makes you unable to see clearly, feeling heavy, your thinking blurred, unable to judge clearly; your emotions are constantly stirred, your spirit feels weighed down, it becomes hard to pray quietly or read Scripture; you fall into an endless cycle of self-defense, self-justification, and suspicion. The more you try to prove yourself right, the deeper you sink into this fog — sometimes what began as one person being attacked ends with both parties bound by Leviathan, attacking each other endlessly, especially common in marriages, forming a vicious cycle.</p>
+
+  <h2 class="sub">Symptom Five: Attacks Credibility and Produces Slander</h2>
+  <p>Leviathan attacks a person's credibility and influence through false accusations and reckless charges, condemning loudly whether or not there is evidence, stirring up public opinion among bystanders. It twists motives, takes things out of context, and causes people to question another's motives, character, and integrity without any reasonable basis.</p>
+  <p>Root reference in Genesis: The first thing the serpent did was twist God's word — &ldquo;Yea, hath God said&hellip;?&rdquo; It does not directly deny truth, but first distorts it, holding what you said up to a distorted mirror so that doubt begins to creep in; once doubt enters, people become easy to deceive.</p>
+
+  <h2 class="sub">Symptom Six: Traps People in Endless Self-Defense</h2>
+  <p>Leviathan does not necessarily tempt people into obvious sin; it prefers that people live long-term in a state of constantly defending themselves — &ldquo;I'm not wrong, they just don't understand me.&rdquo; This process itself is a form of bondage: the more you try to prove yourself, the more easily you fall into strife; true spiritual victory is not winning the argument but guarding your own heart.</p>
+  <p>Practical reminder: Learn to say the hardest things in the gentlest way, without embellishment, saying only what's necessary; listen carefully to what the other person is saying first, and give room for adjustment — speaking loudly always comes at a cost.</p>
+
+  <h1 class="sec">IV. How to Discern: Normal Friction vs. Leviathan's Attack</h1>
+  <table class="compare">
+    <tr><th>Trait</th><th>Normal Interpersonal Friction</th><th>Leviathan's Pattern</th></tr>
+    <tr><td>Communication</td><td>Occasional miscommunication or misunderstanding</td><td>Words deliberately twisted, motives maliciously assumed</td></tr>
+    <tr><td>Effect of Explanation</td><td>Brings clarity and reconciliation</td><td>The more you explain, the deeper the misunderstanding — even becomes new ammunition</td></tr>
+    <tr><td>Path to Resolution</td><td>Sincere apology brings peace and restoration</td><td>Apology invites more accusations, old grievances dredged up</td></tr>
+    <tr><td>Assumption of Motive</td><td>Believes the other person has basic good will</td><td>Questions the other's motive and character with no reasonable basis</td></tr>
+    <tr><td>Core Attitude</td><td>Willing to reflect, seeks common ground, restores relationship</td><td>Absolute pride, self-righteous, extremely defensive, desperate to prove oneself right</td></tr>
+    <tr><td>Spiritual Atmosphere</td><td>Brief emotional flare-up, followed by peace</td><td>Persistent heaviness, confusion, tearing, extreme exhaustion; unable to pray quietly</td></tr>
+  </table>
+
+  <h1 class="sec">V. Leviathan's Ultimate Purpose</h1>
+  <p>Leviathan's goal is not merely to create misunderstanding. Its ultimate aims are to:</p>
+  <ol class="numbered">
+    <li>Destroy covenant relationships</li>
+    <li>Destroy marriages</li>
+    <li>Destroy the relationship between pastors and leaders</li>
+    <li>Destroy the relationship between leaders and their flock</li>
+    <li>Destroy trust between teams</li>
+    <li>Destroy relationships between nations</li>
+    <li>Destroy the unity of the church</li>
+    <li>Cause leaders to suspect one another</li>
+    <li>Pollute prophetic voices, making their words harsh</li>
+    <li>Trap intercessors in a spirit of accusation</li>
+    <li>Slow God's work through internal conflict</li>
+    <li>Turn people's hearts from humility to pride</li>
+  </ol>
+  <p>In this end-time season, the enemy is doing everything possible to attack prophetic and apostolic messages, ministries, and relationships — once these areas come under attack, the advance of God's kingdom is hindered.</p>
+
+  <h1 class="sec">VI. Five Keys to Victory</h1>
+
+  <h3 class="point">Key One: Humility</h3>
+  <p>The enemy fears nothing more than humility. Wherever pride reigns, that is fertile ground for Leviathan to operate; the more a person humbles themselves, the weaker Leviathan's influence becomes. When facing conflict, examine yourself first with the spiritual mirror:</p>
+  <ul class="bullets">
+    <li>Is there pride in me? (Slow down and listen fully before asking why you're being accused)</li>
+    <li>Is there excessive defensiveness in me?</li>
+    <li>Is there a refusal to be corrected in me?</li>
+    <li>Do I treat my own feelings as absolute truth?</li>
+    <li>Am I using spiritual language to cover up my own hurt?</li>
+  </ul>
+  <p>True humility is not thinking little of yourself, but being willing to receive God's light and let truth transform you.</p>
+
+  <h3 class="point">Key Two: Bless Instead of Accuse</h3>
+  <p>When others reject, misunderstand, or slander us, the natural response is to defend ourselves, attack back, and prove we're not wrong — but this only leads into a vicious cycle. Spiritual people must learn to bless those who curse us, cutting off the cycle, guarding our hearts, and leaving no room for the enemy to work. When the fight can't get started, Leviathan has nothing to work with.</p>
+
+  <h3 class="point">Key Three: Stop Feeding the Fire</h3>
+  <div class="verse">&ldquo;For lack of wood the fire goeth out: so where there is no talebearer, the strife ceaseth.&rdquo; (Proverbs 26:20)</div>
+  <ul class="bullets">
+    <li>Do not forward any unverified information</li>
+    <li>Do not escalate conflicts or add fuel to the fire</li>
+    <li>Do not participate in spiritual gossip; do not pass along every word</li>
+  </ul>
+
+  <h3 class="point">Key Four: Restore Clarity Through Truth</h3>
+  <p>Return to facts, return to Scripture, return to face-to-face communication; do not speculate on or judge others' motives, and do not let third-party opinions dictate the relationship. Leviathan twists truth, but God's truth sets everything back in its proper place — truth brings light, and light always dispels darkness and confusion.</p>
+
+  <h3 class="point">Key Five: Reject Spiritual Pride</h3>
+  <p>Intercessors and prophetic teams need to be especially careful of this blind spot: &ldquo;I heard from God, so I don't need to be tested,&rdquo; &ldquo;I'm more spiritual than my leader,&rdquo; &ldquo;I'm speaking the truth, so it doesn't matter if it hurts someone.&rdquo; A prophet is human and can make mistakes; they need to be tested by others — being &ldquo;close to God&rdquo; does not automatically make one absolutely correct.</p>
+  <p>Revelation that truly comes from God never causes a person to lose humility; those who truly know God become more humble the more they know Him.</p>
+
+  <h1 class="sec">VII. Summary</h1>
+  <p>Leviathan's most visible work: twisting words, stirring up pride, sowing strife, breaking covenants, attacking unity.</p>
+  <p>True spiritual maturity is not only about pointing out Leviathan's work in others, but being willing to let the Holy Spirit shine light on our own hearts. When we — and the church — live in truth and humility, Leviathan loses its most important foothold: light exposes darkness, truth tears down lies, and love and unity ultimately overcome the work of division.</p>
+
+  <h1 class="sec">VIII. Discussion and Application Questions</h1>
+  <ol class="numbered">
+    <li>Think back to a recent experience of being seriously misunderstood in communication: did your response look more like &ldquo;normal friction&rdquo; or the &ldquo;Leviathan pattern&rdquo;?</li>
+    <li>In marriage, family, ministry, or an intercessory team, have I ever experienced the cycle of &ldquo;the more I explain, the deeper the misunderstanding&rdquo;? How did I handle it at the time?</li>
+    <li>Reading Job 41:15-17, &ldquo;The Anatomy of Pride&rdquo; — is there any part of me that is &ldquo;shut up together,&rdquo; refusing correction?</li>
+    <li>Of the five self-examination questions, which one challenges me the most?</li>
+    <li>&ldquo;Bless instead of accuse&rdquo; and &ldquo;stop feeding the fire&rdquo; — how can I put these two keys into practice this week, specifically?</li>
+  </ol>
+
+  <h1 class="sec">Closing Prayer</h1>
+  <div class="prayer-box">
+    <p>Father, we pray in this critical season of spiritual warfare: guard us from being divided by pride, by the noise of public opinion, or by any work of the enemy's division — in our families, and in our nations. Lord, we pray that You would take control, bless us to understand Your word and live it out, walking in righteousness and holiness, walking in love and gentleness. In Jesus' name we pray, Amen!</p>
+  </div>
+
+  <div class="footer-note">Understanding Leviathan · Teaching Outline · Compiled from 【RTOD Pure Message】 (13.07.2026)</div>
+
+</div>
+</body>
+</html>
